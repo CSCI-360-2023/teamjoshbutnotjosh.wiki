@@ -74,7 +74,7 @@ The College of Charleston requests the development of a secure application to fa
 - **Frequency of Occurrence**: High.
 - **Miscellaneous**: Ensuring strong encryption and hashing algorithms are in place for password security.
 
-### Functions of System
+### 2. Functions of System
 
 #### **2.1 Search for Events**
 - **Use case name**: Event Search Functionality
