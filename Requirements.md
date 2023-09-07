@@ -18,4 +18,4 @@
 # Stretch goals: 
 * Add purchased tickets event date/time and info to the user's Google Calendar  
 * Allow users to choose their seats (if seated event) 
- * Update seat map 
+  * Update seat map 
