@@ -124,7 +124,66 @@ The College of Charleston requests the development of a secure application to fa
 - **Frequency of Occurrence**: Moderate.
 - **Miscellaneous**: Maintaining a reliable and secure payment process is crucial, along with real-time updates to ticket inventory.
 
+#### **2.3 Mock Process Payment**
+- **Use case name**: Mock Process Payment
+- **Scope**: Secure Ticketing System
+- **Level**: User Goal
+- **Primary Actor**: User
+- **Stakeholders and Interests**:
+  - **User**: Expects a smooth and secure payment process.
+  - **System Administrator**: Ensures the system simulates a secure and smooth payment process without real transaction taking place.
+- **Preconditions**: The user has selected tickets for purchase and is in the payment section.
+- **Success Guarantee**: User successfully completes the mock payment process.
+- **Main Success Scenario**:
+  1. User enters payment details in the provided fields.
+  2. System validates the entered payment details.
+  3. System processes the mock payment successfully.
+- **Extensions**:
+  3a. System shows an error message if the mock payment process fails.
+- **Special Requirements**: Integration with a mock payment gateway to simulate the payment process.
+- **Technology and Data Variations List**: N/A
+- **Frequency of Occurrence**: High
+- **Miscellaneous**: The mock payment gateway should resemble a real payment gateway to give users a realistic experience.
 
+#### **2.4 Display Message of Payment Success**
+- **Use case name**: Display Message of Payment Success
+- **Scope**: Secure Ticketing System
+- **Level**: User Goal
+- **Primary Actor**: System
+- **Stakeholders and Interests**:
+  - **User**: Expects a clear confirmation that the payment was successful.
+  - **System Administrator**: Needs to ensure the system accurately communicates the status of the payment to the user.
+- **Preconditions**: The mock payment process has been successfully completed.
+- **Success Guarantee**: User sees a clear confirmation message indicating successful payment.
+- **Main Success Scenario**:
+  1. System verifies the success of the mock payment process.
+  2. System displays a success message to the user.
+- **Extensions**: N/A
+- **Special Requirements**: Clear and user-friendly interface to convey success messages.
+- **Technology and Data Variations List**: N/A
+- **Frequency of Occurrence**: High
+- **Miscellaneous**: The message should be concise and clearly indicate the success of the transaction.
+
+#### **2.5 Update Ticket Inventory**
+- **Use case name**: Update Ticket Inventory
+- **Scope**: Secure Ticketing System
+- **Level**: System Operation
+- **Primary Actor**: System
+- **Stakeholders and Interests**:
+  - **Event Organizer**: Requires an accurate and real-time update of the ticket inventory.
+  - **System Administrator**: Needs to maintain accurate data on ticket inventory for management and reporting.
+- **Preconditions**: Tickets have been successfully purchased through the system.
+- **Success Guarantee**: The ticket inventory is updated accurately to reflect the new status.
+- **Main Success Scenario**:
+  1. System acknowledges the successful transaction.
+  2. System updates the ticket inventory to reflect the purchase.
+  3. System maintains an accurate count of available tickets for the event.
+- **Extensions**:
+  - 3a. System sends a notification to the event organizer if the ticket inventory reaches a low threshold.
+- **Special Requirements**: Integration with a robust database system to maintain and update ticket inventory in real-time.
+- **Technology and Data Variations List**: N/A
+- **Frequency of Occurrence**: Moderate
+- **Miscellaneous**: The system should be able to handle high traffic and multiple concurrent updates to the ticket inventory without errors or delays.
 
 ## Stretch Goals
 
