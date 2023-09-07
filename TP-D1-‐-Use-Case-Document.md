@@ -187,12 +187,12 @@ The College of Charleston requests the development of a secure application to fa
 - **Frequency of Occurrence**: Moderate
 - **Miscellaneous**: The system should be able to handle high traffic and multiple concurrent updates to the ticket inventory without errors or delays.
 
-## Stretch Goals
+### 3. Stretch Goals
 
-### 3.1 Google Calendar Integration
+#### 3.1 Google Calendar Integration
 (Follow the same template with respective details for Google Calendar Integration)
 
-### 3.2 Seat Selection
+#### 3.2 Seat Selection
 (Follow the same template with respective details for Seat Selection)
 
 ## Conclusion
