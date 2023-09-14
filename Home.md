@@ -1,3 +1,3 @@
 Welcome to the teamjoshbutnotjosh wiki!
 
-Vision - 
+Vision - Love our team members
