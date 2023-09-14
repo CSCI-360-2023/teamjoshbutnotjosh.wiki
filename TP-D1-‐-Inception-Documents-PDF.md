@@ -1,0 +1,1 @@
+GitHub Wiki does not accept PDF file uploads.
