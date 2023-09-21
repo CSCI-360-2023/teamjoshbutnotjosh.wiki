@@ -644,7 +644,6 @@ href="file:///C:/Users/leoge/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
 <!--
  /* Font Definitions */
  @font-face
@@ -1074,7 +1073,6 @@ ol
 ul
 	{margin-bottom:0in;}
 -->
-</style>
 <!--[if gte mso 10]>
 <style>
  /* Style Definitions */
