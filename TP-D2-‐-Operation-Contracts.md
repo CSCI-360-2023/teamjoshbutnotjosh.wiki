@@ -1074,7 +1074,7 @@ ul
 	{margin-bottom:0in;}
 -->
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Table Normal";
@@ -1095,7 +1095,7 @@ ul
 	mso-hansi-theme-font:minor-latin;
 	mso-bidi-font-family:"Times New Roman";
 	mso-bidi-theme-font:minor-bidi;}
-</style>
+
 <![endif]--><!--[if gte mso 9]><xml>
  <o:shapedefaults v:ext="edit" spidmax="1040"/>
 </xml><![endif]--><!--[if gte mso 9]><xml>
@@ -1149,12 +1149,12 @@ href="file:///C:/Users/leoge/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xm
 <link rel=Edit-Time-Data
 href="file:///C:/Users/leoge/AppData/Local/Temp/msohtmlclip1/01/clip_editdata.mso">
 <!--[if !mso]>
-<style>
+
 v\:* {behavior:url(#default#VML);}
 o\:* {behavior:url(#default#VML);}
 w\:* {behavior:url(#default#VML);}
 .shape {behavior:url(#default#VML);}
-</style>
+
 <![endif]-->
 <link rel=themeData
 href="file:///C:/Users/leoge/AppData/Local/Temp/msohtmlclip1/01/clip_themedata.thmx">
