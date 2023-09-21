@@ -666,21 +666,6 @@ href="file:///C:/Users/leoge/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 	font-size:11.0pt;
 	font-family:"Arial",sans-serif;
 	mso-fareast-font-family:Arial;}
-p.MsoTitle, li.MsoTitle, div.MsoTitle
-	{mso-style-priority:10;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	mso-style-link:"Title Char";
-	margin-top:3.35pt;
-	margin-right:0in;
-	margin-bottom:0in;
-	margin-left:5.0pt;
-	mso-pagination:none;
-	text-autospace:none;
-	font-size:30.0pt;
-	font-family:"Arial",sans-serif;
-	mso-fareast-font-family:Arial;
-	font-weight:bold;}
 p.MsoBodyText, li.MsoBodyText, div.MsoBodyText
 	{mso-style-priority:1;
 	mso-style-unhide:no;
@@ -705,20 +690,6 @@ span.BodyTextChar
 	mso-fareast-font-family:Arial;
 	mso-hansi-font-family:Arial;
 	mso-bidi-font-family:Arial;}
-span.TitleChar
-	{mso-style-name:"Title Char";
-	mso-style-priority:10;
-	mso-style-unhide:no;
-	mso-style-locked:yes;
-	mso-style-link:Title;
-	mso-ansi-font-size:30.0pt;
-	mso-bidi-font-size:30.0pt;
-	font-family:"Arial",sans-serif;
-	mso-ascii-font-family:Arial;
-	mso-fareast-font-family:Arial;
-	mso-hansi-font-family:Arial;
-	mso-bidi-font-family:Arial;
-	font-weight:bold;}
 p.TableParagraph, li.TableParagraph, div.TableParagraph
 	{mso-style-name:"Table Paragraph";
 	mso-style-priority:1;
@@ -753,21 +724,12 @@ p.TableParagraph, li.TableParagraph, div.TableParagraph
 	text-autospace:none;}
 @page WordSection1
 	{size:8.5in 11.0in;
-	margin:69.0pt 67.0pt 68.25pt 67.0pt;
-	mso-header-margin:0in;
-	mso-footer-margin:26.05pt;
-	mso-page-numbers:1;
+	margin:1.0in 1.0in 1.0in 1.0in;
+	mso-header-margin:.5in;
+	mso-footer-margin:.5in;
 	mso-paper-source:0;}
 div.WordSection1
 	{page:WordSection1;}
-@page WordSection2
-	{size:8.5in 11.0in;
-	margin:71.0pt 67.0pt .5in 67.0pt;
-	mso-header-margin:0in;
-	mso-footer-margin:26.05pt;
-	mso-paper-source:0;}
-div.WordSection2
-	{page:WordSection2;}
  /* List Definitions */
  @list l0
 	{mso-list-id:472911384;
@@ -883,16 +845,16 @@ div.WordSection2
 	mso-fareast-language:EN-US;
 	mso-bidi-language:AR-SA;}
 @list l1
-	{mso-list-id:937635950;
+	{mso-list-id:1658876646;
 	mso-list-type:hybrid;
-	mso-list-template-ids:1010881038 -118819948 -106109288 444362710 -913692936 -2136306854 1894788788 729426970 641630078 -1966951268;}
+	mso-list-template-ids:1659417428 1412838822 1925849638 1439873648 9967926 -2134992562 -736998124 -2035009346 899574972 -74181030;}
 @list l1:level1
 	{mso-level-start-at:0;
 	mso-level-number-format:bullet;
 	mso-level-text:•;
 	mso-level-tab-stop:none;
 	mso-level-number-position:left;
-	margin-left:12.35pt;
+	margin-left:5.8pt;
 	text-indent:-6.6pt;
 	mso-ansi-font-size:10.5pt;
 	mso-bidi-font-size:10.5pt;
@@ -913,7 +875,7 @@ div.WordSection2
 	mso-level-text:•;
 	mso-level-tab-stop:none;
 	mso-level-number-position:left;
-	margin-left:49.35pt;
+	margin-left:43.95pt;
 	text-indent:-6.6pt;
 	mso-ansi-language:EN-US;
 	mso-fareast-language:EN-US;
@@ -924,7 +886,7 @@ div.WordSection2
 	mso-level-text:•;
 	mso-level-tab-stop:none;
 	mso-level-number-position:left;
-	margin-left:86.7pt;
+	margin-left:81.9pt;
 	text-indent:-6.6pt;
 	mso-ansi-language:EN-US;
 	mso-fareast-language:EN-US;
@@ -935,7 +897,7 @@ div.WordSection2
 	mso-level-text:•;
 	mso-level-tab-stop:none;
 	mso-level-number-position:left;
-	margin-left:124.05pt;
+	margin-left:119.85pt;
 	text-indent:-6.6pt;
 	mso-ansi-language:EN-US;
 	mso-fareast-language:EN-US;
@@ -946,7 +908,7 @@ div.WordSection2
 	mso-level-text:•;
 	mso-level-tab-stop:none;
 	mso-level-number-position:left;
-	margin-left:161.4pt;
+	margin-left:157.8pt;
 	text-indent:-6.6pt;
 	mso-ansi-language:EN-US;
 	mso-fareast-language:EN-US;
@@ -957,7 +919,7 @@ div.WordSection2
 	mso-level-text:•;
 	mso-level-tab-stop:none;
 	mso-level-number-position:left;
-	margin-left:198.75pt;
+	margin-left:195.75pt;
 	text-indent:-6.6pt;
 	mso-ansi-language:EN-US;
 	mso-fareast-language:EN-US;
@@ -968,7 +930,7 @@ div.WordSection2
 	mso-level-text:•;
 	mso-level-tab-stop:none;
 	mso-level-number-position:left;
-	margin-left:236.1pt;
+	margin-left:233.7pt;
 	text-indent:-6.6pt;
 	mso-ansi-language:EN-US;
 	mso-fareast-language:EN-US;
@@ -979,7 +941,7 @@ div.WordSection2
 	mso-level-text:•;
 	mso-level-tab-stop:none;
 	mso-level-number-position:left;
-	margin-left:273.45pt;
+	margin-left:271.65pt;
 	text-indent:-6.6pt;
 	mso-ansi-language:EN-US;
 	mso-fareast-language:EN-US;
@@ -990,15 +952,15 @@ div.WordSection2
 	mso-level-text:•;
 	mso-level-tab-stop:none;
 	mso-level-number-position:left;
-	margin-left:310.8pt;
+	margin-left:4.3in;
 	text-indent:-6.6pt;
 	mso-ansi-language:EN-US;
 	mso-fareast-language:EN-US;
 	mso-bidi-language:AR-SA;}
 @list l2
-	{mso-list-id:1304969393;
+	{mso-list-id:1862279057;
 	mso-list-type:hybrid;
-	mso-list-template-ids:256036326 -2035633210 642701318 66718758 -2115730858 -1298208958 2119728280 1639611424 1121353270 1699759344;}
+	mso-list-template-ids:1348234156 679253930 -228296974 -1934429624 1652722228 1782467450 519757964 52300232 -1253117532 -893722198;}
 @list l2:level1
 	{mso-level-start-at:0;
 	mso-level-number-format:bullet;
@@ -1108,232 +1070,6 @@ div.WordSection2
 	mso-ansi-language:EN-US;
 	mso-fareast-language:EN-US;
 	mso-bidi-language:AR-SA;}
-@list l3
-	{mso-list-id:1658876646;
-	mso-list-type:hybrid;
-	mso-list-template-ids:1659417428 1412838822 1925849638 1439873648 9967926 -2134992562 -736998124 -2035009346 899574972 -74181030;}
-@list l3:level1
-	{mso-level-start-at:0;
-	mso-level-number-format:bullet;
-	mso-level-text:•;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:5.8pt;
-	text-indent:-6.6pt;
-	mso-ansi-font-size:10.5pt;
-	mso-bidi-font-size:10.5pt;
-	font-family:"Arial",sans-serif;
-	mso-fareast-font-family:Arial;
-	letter-spacing:0pt;
-	mso-font-width:100%;
-	mso-ansi-language:EN-US;
-	mso-fareast-language:EN-US;
-	mso-bidi-language:AR-SA;
-	mso-ansi-font-weight:normal;
-	mso-bidi-font-weight:normal;
-	mso-ansi-font-style:normal;
-	mso-bidi-font-style:normal;}
-@list l3:level2
-	{mso-level-start-at:0;
-	mso-level-number-format:bullet;
-	mso-level-text:•;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:43.95pt;
-	text-indent:-6.6pt;
-	mso-ansi-language:EN-US;
-	mso-fareast-language:EN-US;
-	mso-bidi-language:AR-SA;}
-@list l3:level3
-	{mso-level-start-at:0;
-	mso-level-number-format:bullet;
-	mso-level-text:•;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:81.9pt;
-	text-indent:-6.6pt;
-	mso-ansi-language:EN-US;
-	mso-fareast-language:EN-US;
-	mso-bidi-language:AR-SA;}
-@list l3:level4
-	{mso-level-start-at:0;
-	mso-level-number-format:bullet;
-	mso-level-text:•;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:119.85pt;
-	text-indent:-6.6pt;
-	mso-ansi-language:EN-US;
-	mso-fareast-language:EN-US;
-	mso-bidi-language:AR-SA;}
-@list l3:level5
-	{mso-level-start-at:0;
-	mso-level-number-format:bullet;
-	mso-level-text:•;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:157.8pt;
-	text-indent:-6.6pt;
-	mso-ansi-language:EN-US;
-	mso-fareast-language:EN-US;
-	mso-bidi-language:AR-SA;}
-@list l3:level6
-	{mso-level-start-at:0;
-	mso-level-number-format:bullet;
-	mso-level-text:•;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:195.75pt;
-	text-indent:-6.6pt;
-	mso-ansi-language:EN-US;
-	mso-fareast-language:EN-US;
-	mso-bidi-language:AR-SA;}
-@list l3:level7
-	{mso-level-start-at:0;
-	mso-level-number-format:bullet;
-	mso-level-text:•;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:233.7pt;
-	text-indent:-6.6pt;
-	mso-ansi-language:EN-US;
-	mso-fareast-language:EN-US;
-	mso-bidi-language:AR-SA;}
-@list l3:level8
-	{mso-level-start-at:0;
-	mso-level-number-format:bullet;
-	mso-level-text:•;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:271.65pt;
-	text-indent:-6.6pt;
-	mso-ansi-language:EN-US;
-	mso-fareast-language:EN-US;
-	mso-bidi-language:AR-SA;}
-@list l3:level9
-	{mso-level-start-at:0;
-	mso-level-number-format:bullet;
-	mso-level-text:•;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:4.3in;
-	text-indent:-6.6pt;
-	mso-ansi-language:EN-US;
-	mso-fareast-language:EN-US;
-	mso-bidi-language:AR-SA;}
-@list l4
-	{mso-list-id:1862279057;
-	mso-list-type:hybrid;
-	mso-list-template-ids:1348234156 679253930 -228296974 -1934429624 1652722228 1782467450 519757964 52300232 -1253117532 -893722198;}
-@list l4:level1
-	{mso-level-start-at:0;
-	mso-level-number-format:bullet;
-	mso-level-text:•;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:5.8pt;
-	text-indent:-6.6pt;
-	mso-ansi-font-size:10.5pt;
-	mso-bidi-font-size:10.5pt;
-	font-family:"Arial",sans-serif;
-	mso-fareast-font-family:Arial;
-	letter-spacing:0pt;
-	mso-font-width:100%;
-	mso-ansi-language:EN-US;
-	mso-fareast-language:EN-US;
-	mso-bidi-language:AR-SA;
-	mso-ansi-font-weight:normal;
-	mso-bidi-font-weight:normal;
-	mso-ansi-font-style:normal;
-	mso-bidi-font-style:normal;}
-@list l4:level2
-	{mso-level-start-at:0;
-	mso-level-number-format:bullet;
-	mso-level-text:•;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:43.95pt;
-	text-indent:-6.6pt;
-	mso-ansi-language:EN-US;
-	mso-fareast-language:EN-US;
-	mso-bidi-language:AR-SA;}
-@list l4:level3
-	{mso-level-start-at:0;
-	mso-level-number-format:bullet;
-	mso-level-text:•;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:81.9pt;
-	text-indent:-6.6pt;
-	mso-ansi-language:EN-US;
-	mso-fareast-language:EN-US;
-	mso-bidi-language:AR-SA;}
-@list l4:level4
-	{mso-level-start-at:0;
-	mso-level-number-format:bullet;
-	mso-level-text:•;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:119.85pt;
-	text-indent:-6.6pt;
-	mso-ansi-language:EN-US;
-	mso-fareast-language:EN-US;
-	mso-bidi-language:AR-SA;}
-@list l4:level5
-	{mso-level-start-at:0;
-	mso-level-number-format:bullet;
-	mso-level-text:•;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:157.8pt;
-	text-indent:-6.6pt;
-	mso-ansi-language:EN-US;
-	mso-fareast-language:EN-US;
-	mso-bidi-language:AR-SA;}
-@list l4:level6
-	{mso-level-start-at:0;
-	mso-level-number-format:bullet;
-	mso-level-text:•;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:195.75pt;
-	text-indent:-6.6pt;
-	mso-ansi-language:EN-US;
-	mso-fareast-language:EN-US;
-	mso-bidi-language:AR-SA;}
-@list l4:level7
-	{mso-level-start-at:0;
-	mso-level-number-format:bullet;
-	mso-level-text:•;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:233.7pt;
-	text-indent:-6.6pt;
-	mso-ansi-language:EN-US;
-	mso-fareast-language:EN-US;
-	mso-bidi-language:AR-SA;}
-@list l4:level8
-	{mso-level-start-at:0;
-	mso-level-number-format:bullet;
-	mso-level-text:•;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:271.65pt;
-	text-indent:-6.6pt;
-	mso-ansi-language:EN-US;
-	mso-fareast-language:EN-US;
-	mso-bidi-language:AR-SA;}
-@list l4:level9
-	{mso-level-start-at:0;
-	mso-level-number-format:bullet;
-	mso-level-text:•;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:4.3in;
-	text-indent:-6.6pt;
-	mso-ansi-language:EN-US;
-	mso-fareast-language:EN-US;
-	mso-bidi-language:AR-SA;}
 ol
 	{margin-bottom:0in;}
 ul
@@ -1364,23 +1100,15 @@ ul
 	mso-bidi-theme-font:minor-bidi;}
 </style>
 <![endif]--><!--[if gte mso 9]><xml>
- <o:shapedefaults v:ext="edit" spidmax="2074"/>
+ <o:shapedefaults v:ext="edit" spidmax="1040"/>
 </xml><![endif]--><!--[if gte mso 9]><xml>
  <o:shapelayout v:ext="edit">
-  <o:idmap v:ext="edit" data="2"/>
+  <o:idmap v:ext="edit" data="1"/>
  </o:shapelayout></xml><![endif]-->
 </head>
 
 <body lang=EN-US style='tab-interval:.5in;word-wrap:break-word'>
 <!--StartFragment-->
-
-<div class=WordSection1>
-
-<p class=MsoTitle><span style='letter-spacing:-.2pt'>Operation</span><span
-style='letter-spacing:-1.2pt'> </span><span style='letter-spacing:-.1pt'>Contracts</span><o:p></o:p></p>
-
-<p class=MsoBodyText><b style='mso-bidi-font-weight:normal'><span
-style='font-size:10.0pt;mso-bidi-font-size:7.5pt'><o:p>&nbsp;</o:p></span></b></p>
 
 <p class=MsoBodyText style='margin-top:.4pt'><b style='mso-bidi-font-weight:
 normal'><span style='font-size:11.5pt;mso-bidi-font-size:7.5pt'><o:p>&nbsp;</o:p></span></b></p>
@@ -1403,88 +1131,7 @@ Preconditions | 1. The user registration process is initiated by a new user. 2. 
 
 
 
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
-
 <!--EndFragment-->
 </body>
 
 </html>
-Operation Contracts
-
-
-Name
-Content
-
-[Operation](https://www.notion.so/Operation-8e4d1c6e039d490e9239156d425dfef2?pvs=21)
-successfulPurchaseTicket(int: ticketlD, int: userlD, object: paymentDetails)
-
-[Cross](https://www.notion.so/Cross-References-5139b01812dc41d283153a8e15879ea6?pvs=21) [References](https://www.notion.so/Cross-References-5139b01812dc41d283153a8e15879ea6?pvs=21)
-•	ticketlD: The unique identifier of the ticket to be purchased. • userlD: The unique identifier of the user making the purchase. • paymentDetails: An object containing payment information such as card number, expiration date, etc.
-
-
-
-[Preconditions](https://www.notion.so/Preconditions-21e17e4b11184076b79ee911c46af091?pvs=21)
-1. The ticketID corresponds to a valid and existing ticket in the system. 2. The userID corresponds to a valid and registered user in the system. 3. The ticket associated with the ticketID is available for purchase (not already sold or reserved). 4. The paymentDetails provided are valid and the payment method has sufficient funds/credit to cover the ticket price. 5. The user has agreed to any terms and conditions required for the ticket purchase.
-
-
-
-
-[Postconditions](https://www.notion.so/Postconditions-6b560a3c9b664e7183322a50ea83284c?pvs=21)
-1. The ticket status is updated to "sold" or "reserved". 2. The ticket's ownership is transferred to the user associated with the userID . 3. The payment is processed successfully, and the payment details are recorded in the system. 4. A purchase confirmation is sent to the user (e.g., via email or in-app notification).
-5. The user's purchase history in the system is updated to include the details of this transaction. 6. The inventory of available tickets in the system is reduced by one, or that specific ticketlD is updated as sold
-[Operation](https://www.notion.so/Operation-e88d9ea58a3e467ea568d8556c94f418?pvs=21)
-successfullogin(int: userlD, string: userPassword)
-[Cross](https://www.notion.so/Cross-References-d60fd39b8bc645748941e65d3accd871?pvs=21) [References](https://www.notion.so/Cross-References-d60fd39b8bc645748941e65d3accd871?pvs=21)
-•	userlD: The username provided by the user to login • userPassword: The password created by the user to login.
-
-[Preconditions](https://www.notion.so/Preconditions-ffd65b5c569e478f8ca34d616bf99706?pvs=21)
-1. The userID corresponds to a valid and registered user in the system. 2. The
-userPassword corresponds to the password associated with the given userID .
-
-[Postconditions](https://www.notion.so/Postconditions-fe70a49c31274be291f2212e56ebd50b?pvs=21)
-1. lf login credentials are valid the user gains access to their account. 2. lf unsuccessful an error message is displayed
-
-[Operation](https://www.notion.so/Operation-7192513ad3634538abcddc79935eba73?pvs=21)
-userNameRegistration(int: userlD, string: userPassword, string: name, string: email)
-
-[Cross](https://www.notion.so/Cross-References-49916209f1294bfcb7336f4493e5713f?pvs=21) [References](https://www.notion.so/Cross-References-49916209f1294bfcb7336f4493e5713f?pvs=21)
-•	userlD: The unique identifier of the user. • userPassword: password for the given user. • name: The full name of the user. • email: email provided by the user.
-
-[Preconditions](https://www.notion.so/Preconditions-08b4bc7961f64d76904ba67d615b8440?pvs=21)
-1. The user registration process is initiated by a new user. 2. The system is accessible and operational.
- 
-Name
-Content
-
-
-[Postconditions](https://www.notion.so/Postconditions-1ac9bfe87df1458ab4f68fd6b5d0a559?pvs=21)
-1. lf successful, the user's account is created. The user can login 2. lf unsuccessful, an error message is displayed. Registration fails
-[Operation](https://www.notion.so/Operation-fff80c2cd1e1473291c79165d05f936c?pvs=21)
-createPassword(int: userlD, string: userPassword)
-[Cross](https://www.notion.so/Cross-References-0c08d2b86650457b92c18d5d2cead3bc?pvs=21) [References](https://www.notion.so/Cross-References-0c08d2b86650457b92c18d5d2cead3bc?pvs=21)
-•	userlD: The username provided by the user to login • userPassword: The password provided by the user to login.
-
-[Preconditions](https://www.notion.so/Preconditions-45f050f7cbd74f66969e60521811eefd?pvs=21)
-1. The userPassword is a length of 8-16 characters, contains two symbols, and one lower and uppercase character.
-[Postconditions](https://www.notion.so/Postconditions-74a6dea986e040cc9787368517ad1f29?pvs=21)
-1. The userPassword is generated for the user.
-
-[Operation](https://www.notion.so/Operation-18fa6af049d94f2788e02bfac66f560e?pvs=21)
-searchEvents(object: events, dateRange: date, string: location, string: category)
-
-[Preconditions](https://www.notion.so/Preconditions-9a0f580abb0743988c80cf5e17ce6bb4?pvs=21)
-1. Database includes events 2. User has permission to search events 3. Search criteria is defined for users.
-[Postconditions](https://www.notion.so/Postconditions-e9d22d27a9014c92847a83d4bf5333e4?pvs=21)
-The operation provides the user with a list of appropriate events
-[Operation](https://www.notion.so/Operation-a936e7ae02644063ba80c330eb4ced99?pvs=21)
-processPayment(int: paymentAmount, paymentMethod: string)
-[Cross](https://www.notion.so/Cross-References-3f7a93d6e41843478155a8328ad16d91?pvs=21) [References](https://www.notion.so/Cross-References-3f7a93d6e41843478155a8328ad16d91?pvs=21)
-
-•	paymentAmount: The amount owed • paymentMethod: Paypal, Visa, etc.
-
-[Preconditions](https://www.notion.so/Preconditions-576428627ae24789ac68d3bcff421d7f?pvs=21)
-1. The user initiating the payment has a valid account or payment method
-registered. 2. Payment details, including the amount and recipient, are provided.
-
-[Postconditions](https://www.notion.so/Postconditions-08616fa9507f4595a72f9edc2edaf2b4?pvs=21)
-1. lf successful, payment is processed and confirmed 2. if unsuccessful an error message is displayed,
