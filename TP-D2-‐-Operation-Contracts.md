@@ -18,7 +18,7 @@ v\:* {behavior:url(#default#VML);}
 o\:* {behavior:url(#default#VML);}
 w\:* {behavior:url(#default#VML);}
 .shape {behavior:url(#default#VML);}
-</style>
+
 <![endif]-->
 <link rel=themeData
 href="file:///C:/Users/leoge/AppData/Local/Temp/msohtmlclip1/01/clip_themedata.thmx">
