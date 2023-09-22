@@ -18,12 +18,14 @@ The College of Charleston requests the development of a secure application to fa
 - **Preconditions**: The user is on the registration page.
 - **Success Guarantee**: User is successfully registered in the system.
 - **Main Success Scenario**:
-  1. User navigates to the registration page.
-  2. User enters a desired username and password.
-  3. System verifies the username's uniqueness and password's security.
-  4. User successfully registers and is redirected to the login page.
+  1. User inputs a desired username during the registration process.
+  2. System verifies the uniqueness of the username in the database, ensuring it's not already taken.
+  3. User begins to create a password adhering to the criteria: a minimum of 15 characters, including lowercase and uppercase letters, numbers, and special characters.
+  4. System verifies the strength and criteria of the password.
+  5. User successfully creates a secure password.
 - **Extensions**:
-  - 3a. System displays an error message if the username is already taken or the password doesn't meet criteria.
+  - a. The system prompts the user to choose another username if the chosen one is already taken.
+  - b. System displays an error message if the username is already taken or the password doesn't meet criteria.
 - **Special Requirements**: None.
 - **Technology and Data Variations List**: 
   - Utilization of secure and encrypted channels for data transmission.
@@ -42,10 +44,10 @@ The College of Charleston requests the development of a secure application to fa
 - **Success Guarantee**: User is successfully logged into the system.
 - **Main Success Scenario**:
   1. User navigates to the login page.
-  2. User enters their unique username and password.
+  2. User enters their unique username and secure password.
   3. System validates the credentials and grants access to the user.
 - **Extensions**:
-  - 3a. System displays an error message for incorrect credentials.
+  - a. System displays an error message for incorrect credentials.
 - **Special Requirements**: None.
 - **Technology and Data Variations List**: 
   - Utilization of secure and encrypted channels for data transmission.
