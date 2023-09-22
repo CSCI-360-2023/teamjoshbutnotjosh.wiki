@@ -84,13 +84,15 @@ The College of Charleston requests the development of a secure application to fa
 - **Stakeholders and Interests**:
   - **User**: Wants an efficient and user-friendly method to search for events.
   - **Event Organizer**: Interested in maximizing the visibility and attendance of the events.
-- **Preconditions**: The user is logged into the system.
+- **Preconditions**: None. (User doesn't need to be logged in to search for events.)
 - **Success Guarantee**: User successfully finds and views details of desired events.
 - **Main Success Scenario**:
   1. User navigates to the event search section.
-  2. User enters specific search criteria to find events.
-  3. System displays a list of events matching the criteria.
-  4. User views detailed information of selected events.
+  2. User enters specific search criteria to find events, into a search bar.
+  3. User selects filters to assist in narrowing down search results.
+  4. User sorts results based on preferred factors such as date and price.
+  5. System displays a list of events matching the criteria.
+  6. User views detailed information of selected events.
 - **Extensions**:
   - 3a. System displays a message if no events match the search criteria.
 - **Special Requirements**: None.
@@ -186,6 +188,24 @@ The College of Charleston requests the development of a secure application to fa
 - **Technology and Data Variations List**: N/A
 - **Frequency of Occurrence**: Moderate
 - **Miscellaneous**: The system should be able to handle high traffic and multiple concurrent updates to the ticket inventory without errors or delays.
+
+#### **2.6 Receive Confirmation and Tickets**
+- **Use case name**: Receive Confirmation and Tickets
+- **Scope**: Secure Ticketing System
+- **Level**: User Goal
+- **Primary Actor**: System
+- **Stakeholders and Interests**:
+  - **User**: Expects to receive a confirmation email/text after a successful ticket purchase.
+- **Preconditions**: The user has successfully purchased a ticket.
+- **Success Guarantee**: User receives a confirmation email/text with ticket and event details.
+- **Main Success Scenario**:
+  1. System triggers a confirmation message after successful payment.
+  2. User receives an email/text with the ticket, event details, and a confirmation number.
+- **Extensions**: N/A
+- **Special Requirements**: Integration with email and SMS gateways.
+- **Technology and Data Variations List**: N/A
+- **Frequency of Occurrence**: Moderate
+
 
 ### 3. Stretch Goals
 
