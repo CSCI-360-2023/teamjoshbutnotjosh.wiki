@@ -101,7 +101,27 @@ The College of Charleston requests the development of a secure application to fa
 - **Frequency of Occurrence**: High.
 - **Miscellaneous**: Ensuring the accuracy and up-to-dateness of event information is critical.
 
-#### **2.2 Purchase Tickets**
+#### **2.2 View Event Details**
+- **Use case name**: View Event Details
+- **Scope**: Secure Ticketing System
+- **Level**: User Goal
+- **Primary Actor**: User
+- **Stakeholders and Interests**:
+  - **User**: Wants to view comprehensive details about an event before making a purchase.
+  - **Event Organizer**: Interested in providing all necessary information to potential attendees.
+- **Preconditions**: The user is on the event listings page.
+- **Success Guarantee**: User successfully navigates to and views the Event Details page.
+- **Main Success Scenario**:
+  1. User selects an event from the event listings.
+  2. System navigates the user to the Event Details page.
+  3. User views detailed information about the event, such as date, location, performers, ticket price, etc.
+- **Extensions**: N/A
+- **Special Requirements**: None.
+- **Technology and Data Variations List**: N/A
+- **Frequency of Occurrence**: High
+
+
+#### **2.3 Purchase Tickets**
 - **Use case name**: Ticket Purchase Process
 - **Scope**: Secure Ticketing System
 - **Level**: User Goal
@@ -128,7 +148,7 @@ The College of Charleston requests the development of a secure application to fa
 - **Frequency of Occurrence**: Moderate.
 - **Miscellaneous**: Maintaining a reliable and secure payment process is crucial, along with real-time updates to ticket inventory.
 
-#### **2.3 Mock Process Payment**
+#### **2.4 Mock Process Payment**
 - **Use case name**: Mock Process Payment
 - **Scope**: Secure Ticketing System
 - **Level**: User Goal
@@ -136,20 +156,24 @@ The College of Charleston requests the development of a secure application to fa
 - **Stakeholders and Interests**:
   - **User**: Expects a smooth and secure payment process.
   - **System Administrator**: Ensures the system simulates a secure and smooth payment process without real transaction taking place.
-- **Preconditions**: The user has selected tickets for purchase and is in the payment section.
+- **Preconditions**: The user has clicked on an event and is now on the "Event Details" page.
 - **Success Guarantee**: User successfully completes the mock payment process.
 - **Main Success Scenario**:
-  1. User enters payment details in the provided fields.
-  2. System validates the entered payment details.
-  3. System processes the mock payment successfully.
+  1. User selects the quantity of tickets they wish to purchase.
+  2. User clicks on the green "Purchase Tickets" button.
+  3. A payment modal pops up, prompting the user to enter payment details.
+  4. User selects a payment method (Stripe, Plaid, PayPal, ApplePay, etc.), or manually enters card information, and clicks "Pay Now".
+  5. System verifies the payment, updates ticket inventory, and sends a confirmation to the user via email/text containing Order Details 
+      (date, payment receipt, event details, and the order confirmation # which can be used for reference if support is needed in the future).
+
 - **Extensions**:
-  3a. System shows an error message if the mock payment process fails.
+  3a. System shows an error message if the mock payment process fails. (red "Payment Failed" icon displays on the modal).
 - **Special Requirements**: Integration with a mock payment gateway to simulate the payment process.
 - **Technology and Data Variations List**: N/A
 - **Frequency of Occurrence**: High
 - **Miscellaneous**: The mock payment gateway should resemble a real payment gateway to give users a realistic experience.
 
-#### **2.4 Display Message of Payment Success**
+#### **2.5 Display Message of Payment Success**
 - **Use case name**: Display Message of Payment Success
 - **Scope**: Secure Ticketing System
 - **Level**: User Goal
@@ -168,7 +192,7 @@ The College of Charleston requests the development of a secure application to fa
 - **Frequency of Occurrence**: High
 - **Miscellaneous**: The message should be concise and clearly indicate the success of the transaction.
 
-#### **2.5 Update Ticket Inventory**
+#### **2.6 Update Ticket Inventory**
 - **Use case name**: Update Ticket Inventory
 - **Scope**: Secure Ticketing System
 - **Level**: System Operation
@@ -189,22 +213,52 @@ The College of Charleston requests the development of a secure application to fa
 - **Frequency of Occurrence**: Moderate
 - **Miscellaneous**: The system should be able to handle high traffic and multiple concurrent updates to the ticket inventory without errors or delays.
 
-#### **2.6 Receive Confirmation and Tickets**
-- **Use case name**: Receive Confirmation and Tickets
+#### **2.7 Order Confirmation and Ticket/QR Code Delivery**
+- **Use case name**: Order Confirmation and Ticket/QR Code Delivery
 - **Scope**: Secure Ticketing System
 - **Level**: User Goal
 - **Primary Actor**: System
 - **Stakeholders and Interests**:
-  - **User**: Expects to receive a confirmation email/text after a successful ticket purchase.
-- **Preconditions**: The user has successfully purchased a ticket.
-- **Success Guarantee**: User receives a confirmation email/text with ticket and event details.
+  - **User**: Expects a prompt and clear confirmation of their successful purchase, along with the delivery of their tickets and QR code.
+  - **Event Organizer**: Interested in ensuring that tickets and QR codes are delivered reliably and securely.
+- **Preconditions**: The user has successfully completed a ticket purchase.
+- **Success Guarantee**: User is directed to an Order Confirmation Page and receives a confirmation message, tickets, and a unique QR code.
 - **Main Success Scenario**:
-  1. System triggers a confirmation message after successful payment.
-  2. User receives an email/text with the ticket, event details, and a confirmation number.
-- **Extensions**: N/A
-- **Special Requirements**: Integration with email and SMS gateways.
+  1. System successfully processes the user's payment.
+  2. System generates a confirmation number for the transaction.
+  3. System generates a unique QR code corresponding to the user's order.
+  4. System redirects the user to an Order Confirmation Page, displaying a receipt, order details, and the QR code.
+  5. System sends the same order details, tickets, and QR code in a PDF format to the user's email and as a text message.
+  6. System logs the transaction for future reference.
+- **Extensions**:
+  - 5a. System retries sending the confirmation, tickets, and QR code in case of delivery failure.
+- **Special Requirements**: Integration with email and/or SMS services for ticket and QR code delivery. Capability to generate QR codes and PDFs.
 - **Technology and Data Variations List**: N/A
-- **Frequency of Occurrence**: Moderate
+- **Frequency of Occurrence**: High
+
+
+#### **2.8 QR Code Ticket Verification**
+- **Use case name**: QR Code Ticket Verification
+- **Scope**: Secure Ticketing System
+- **Level**: User Goal
+- **Primary Actor**: System
+- **Stakeholders and Interests**:
+  - **User**: Expects a convenient way to gain entry to the event.
+  - **Event Organizer**: Interested in a secure and efficient method for verifying tickets.
+  - **Bouncers/Staff**: Require a quick and reliable method to verify tickets at the door.
+- **Preconditions**: A ticket has been successfully purchased and a QR code has been generated and sent to the user.
+- **Success Guarantee**: The user gains entry to the event upon successful verification of the QR code.
+- **Main Success Scenario**:
+  1. User arrives at the event and presents the QR code at the door.
+  2. Staff scans the QR code using a smartphone or specialized scanner.
+  3. System validates the QR code against the database.
+  4. User is granted entry upon successful validation.
+- **Extensions**:
+  - 3a. System alerts staff if the QR code is invalid or has already been used.
+- **Special Requirements**: Integration with a QR code generation and scanning system.
+- **Technology and Data Variations List**: N/A
+- **Frequency of Occurrence**: High
+
 
 
 ### 3. Stretch Goals
