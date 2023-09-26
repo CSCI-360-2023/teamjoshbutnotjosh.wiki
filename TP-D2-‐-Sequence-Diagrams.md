@@ -1,5 +1,5 @@
 # Higher Level Individual Use Cases
-## User Registration
+### User Registration
 ![‎updated wiki ‎001](https://github.com/CSCI-360-2023/teamjoshbutnotjosh/assets/97102576/ec49ddd5-5a63-4356-93d4-9c2ec455bb0d)
 
 ## User Login
