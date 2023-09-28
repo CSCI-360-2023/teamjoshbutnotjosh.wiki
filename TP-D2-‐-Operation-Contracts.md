@@ -25,7 +25,7 @@ Postconditions | 1. If login credentials are valid, the user gains access to the
 ---
 ---
 <h1>System Features</h1>
----
+
 <h3><strong>Use Case 2.1: Search for Events</strong></h3>
 
 
