@@ -1,1 +1,1 @@
-<img width="539" alt="image" src="https://github.com/CSCI-360-2023/teamjoshbutnotjosh/assets/138282137/be73a8bc-df60-4353-b260-44c413a6cac5">
+![image](https://github.com/CSCI-360-2023/teamjoshbutnotjosh/assets/138282137/3710db73-caa7-4cff-af34-1d8590963496)
