@@ -1,2 +1,2 @@
 # Logical View
-Logical View
+Class diagrams
