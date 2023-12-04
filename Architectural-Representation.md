@@ -1,5 +1,5 @@
 # Architectural Representation
-Logical View
+Logical View \n
 Development View
 Deployment View
 Process View
